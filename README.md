@@ -17,14 +17,6 @@ Real-time hand gesture recognition using MediaPipe and OpenCV. This project dete
 * Webcam mirror mode
 * Lightweight and beginner-friendly implementation
 
-## Preview
-
-![Preview](https://files.catbox.moe/m0n6si.jpg)
-
-Direct image link:
-
-https://files.catbox.moe/m0n6si.jpg
-
 ---
 
 ## How It Works
