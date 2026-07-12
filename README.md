@@ -48,7 +48,7 @@ A debounce mechanism is implemented to prevent accidental gesture switching caus
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/hand-gesture-blur-controller.git
+git clone https://github.com/Dazi-16/hand-gesture-blur-controller.git
 cd hand-gesture-blur-controller
 ```
 
